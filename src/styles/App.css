@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* GrantChain Application Styles */
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Dark mode base styles */
+body {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+/* Card shadows and transitions */
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Tailwind-based application - custom styles for enhanced UX */
+@layer components {
+  .btn-custom {
+    @apply px-4 py-2 rounded-lg font-medium transition-all duration-200;
+  }
+  
+  .card-custom {
+    @apply bg-slate-800 rounded-xl border border-slate-700 p-6 shadow-lg;
+  }
+}
+
